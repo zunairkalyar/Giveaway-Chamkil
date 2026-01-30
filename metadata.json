@@ -1,0 +1,7 @@
+{
+  "name": "Shopify Giveaway Embed",
+  "description": "A high-performance, single-page giveaway engine designed for Shopify embedding with real-time voting and community goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
